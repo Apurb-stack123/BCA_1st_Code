@@ -12,4 +12,8 @@ int main (){
         printf ("The greatest number is: %lld", c);
 }
 return 0;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> 89672b58039fb02e1772b36432c9c513ec9795d2
